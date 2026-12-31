@@ -1,8 +1,7 @@
 {
   "expo": {
     "name": "Finance Tools",
-    "slug": "snack-d1d9ef7f-172e-47f1-a40c-024831d4e9ec",
-    "owner": "sunilmoters-team",
+    "slug": "finance-tools",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -17,11 +16,6 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
-    "extra": {
-      "eas": {
-        "projectId": "e0479be9-caf2-4785-b958-d28694e25aab"
       }
     }
   }
